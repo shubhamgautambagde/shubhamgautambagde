@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Shubham Bagde — Website Design, Digital Marketing and SaaS Products, Nagpur India">
+<img src="assets/ocean-banner-v2.svg" width="100%" alt="Shubham Bagde — Website Design, Digital Marketing and SaaS Products, Nagpur India">
 
-<img src="assets/typing.svg" width="88%" alt="I build websites that sell, tools that work, and products people can try">
+<img src="assets/ocean-typing-v2.svg" width="88%" alt="I build websites that sell, tools that work, and products people can try">
 
 <table><tr>
 <td align="center" width="220"><img src="profile.jpg" width="170" alt="Shubham Bagde"></td>
@@ -16,17 +16,17 @@
 [![💬 WhatsApp](https://img.shields.io/badge/%F0%9F%92%AC%20WhatsApp-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917887778291)
 [![📧 Email](https://img.shields.io/badge/%F0%9F%93%A7%20Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhamgbagde@gmail.com)
 
-<img src="assets/marquee.svg" width="100%" alt="PHP, MySQL, JavaScript, SEO, Google Ads, Meta Ads, WhatsApp Business API">
+<img src="assets/ocean-marquee-v2.svg" width="100%" alt="PHP, MySQL, JavaScript, SEO, Google Ads, Meta Ads, WhatsApp Business API">
 
 | 📍 Location | 🏢 Businesses | 🚀 Products | 🛠 Core Stack |
 |:---:|:---:|:---:|:---:|
 | **Nagpur, India** | **Pixelio · Ready Multi Service** | **29 working demos** | **PHP · MySQL · JavaScript** |
 
-<img src="assets/divider.svg" width="100%" alt="">
-<img src="assets/header-what-i-do.svg" width="100%" alt="What I Do">
-<img src="assets/what-i-do.svg" width="100%" alt="Websites, Marketing and SaaS Products">
-<img src="assets/divider.svg" width="100%" alt="">
-<img src="assets/header-products.svg" width="100%" alt="Featured Products">
+<img src="assets/ocean-divider-v2.svg" width="100%" alt="">
+<img src="assets/ocean-header-what-i-do-v2.svg" width="100%" alt="What I Do">
+<img src="assets/ocean-what-i-do-v2.svg" width="100%" alt="Websites, Marketing and SaaS Products">
+<img src="assets/ocean-divider-v2.svg" width="100%" alt="">
+<img src="assets/ocean-header-products-v2.svg" width="100%" alt="Featured Products">
 
 </div>
 
@@ -66,16 +66,16 @@
 > 💡 **How the demos work:** each demo runs entirely in your browser with sample data — the tools genuinely work (create, edit, search, export), and anything that needs a server, an API key, or a payment gateway in the full product is clearly labeled as a simulation. No fake results, ever.
 
 <div align="center">
-<img src="assets/divider.svg" width="100%" alt="">
-<img src="assets/header-services.svg" width="100%" alt="Services — Pixelio">
-<img src="assets/services.svg" width="100%" alt="Starter ₹9,999, Business ₹19,999 most popular, Premium ₹34,999, Maintenance ₹999 per month">
+<img src="assets/ocean-divider-v2.svg" width="100%" alt="">
+<img src="assets/ocean-header-services-v2.svg" width="100%" alt="Services — Pixelio">
+<img src="assets/ocean-services-v2.svg" width="100%" alt="Starter ₹9,999, Business ₹19,999 most popular, Premium ₹34,999, Maintenance ₹999 per month">
 </div>
 
 Also available: SEO, Google & Meta ads, social media marketing, and custom PHP/MySQL software like the products above.
 
 <div align="center">
-<img src="assets/divider.svg" width="100%" alt="">
-<img src="assets/header-tech.svg" width="100%" alt="Tech Stack">
+<img src="assets/ocean-divider-v2.svg" width="100%" alt="">
+<img src="assets/ocean-header-tech-v2.svg" width="100%" alt="Tech Stack">
 <br><br>
 
 ![PHP](https://img.shields.io/badge/PHP%208-2563EB?style=for-the-badge&logo=php&logoColor=white)
@@ -100,8 +100,8 @@ Also available: SEO, Google & Meta ads, social media marketing, and custom PHP/M
 | **Hosting** | Shared hosting friendly (cPanel / ServerByt), GitHub Pages demos |
 
 <div align="center">
-<img src="assets/divider.svg" width="100%" alt="">
-<img src="assets/header-websites.svg" width="100%" alt="My Websites">
+<img src="assets/ocean-divider-v2.svg" width="100%" alt="">
+<img src="assets/ocean-header-websites-v2.svg" width="100%" alt="My Websites">
 </div>
 
 <table>
@@ -110,8 +110,8 @@ Also available: SEO, Google & Meta ads, social media marketing, and custom PHP/M
 </table>
 
 <div align="center">
-<img src="assets/divider.svg" width="100%" alt="">
-<img src="assets/header-contact.svg" width="100%" alt="Let's Work Together">
+<img src="assets/ocean-divider-v2.svg" width="100%" alt="">
+<img src="assets/ocean-header-contact-v2.svg" width="100%" alt="Let's Work Together">
 <br><br>
 
 [![💬 Chat on WhatsApp](https://img.shields.io/badge/%F0%9F%92%AC%20Chat%20on%20WhatsApp-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917887778291)
@@ -126,6 +126,6 @@ Also available: SEO, Google & Meta ads, social media marketing, and custom PHP/M
 
 ⭐ *If a demo helped you, a star on the repo means a lot.*
 
-<img src="assets/footer.svg" width="100%" alt="Turning ideas into real solutions through code, creativity and consistency — Pixelio, Ready Multi Service, Nagpur India">
+<img src="assets/ocean-footer-v2.svg" width="100%" alt="Turning ideas into real solutions through code, creativity and consistency — Pixelio, Ready Multi Service, Nagpur India">
 
 </div>
