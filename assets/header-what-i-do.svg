@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0%" stop-color="#8a6420"/><stop offset="28%" stop-color="#f6e27a"/><stop offset="52%" stop-color="#d4af37"/><stop offset="78%" stop-color="#fbeec0"/><stop offset="100%" stop-color="#8a6420"/></linearGradient>
+<linearGradient id="bg" x1="0" x2="1"><stop offset="0%" stop-color="#050403"/><stop offset="50%" stop-color="#1c160c"/><stop offset="100%" stop-color="#050403"/></linearGradient>
+</defs>
+<rect x="2" y="2" width="1196" height="106" rx="18" fill="url(#bg)" stroke="url(#g)" stroke-width="2"/>
+<rect x="10" y="10" width="1180" height="90" rx="13" fill="none" stroke="#d4af37" stroke-opacity=".35"/>
+<circle cx="72" cy="55" r="34" fill="#0d0a06" stroke="url(#g)" stroke-width="2"/>
+<text x="72" y="68" text-anchor="middle" font-size="32">✦</text>
+<text x="128" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" letter-spacing="3" fill="url(#g)">WHAT I DO</text>
+<text x="130" y="82" font-family="Arial, sans-serif" font-size="17" letter-spacing="2" fill="#e8dcc0">WEBSITES  •  MARKETING  •  SAAS PRODUCTS</text>
+<text x="1140" y="68" text-anchor="middle" font-size="26" fill="#d4af37">◆</text>
+</svg>
