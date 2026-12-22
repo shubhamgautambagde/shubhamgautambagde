@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0%" stop-color="#050403"/><stop offset="18%" stop-color="#8a6420"/><stop offset="50%" stop-color="#f6e27a"/><stop offset="82%" stop-color="#8a6420"/><stop offset="100%" stop-color="#050403"/></linearGradient></defs>
-<rect x="0" y="13" width="1200" height="2" fill="url(#g)"/>
-<rect x="588" y="4" width="24" height="24" rx="3" transform="rotate(45 600 16)" fill="#0d0a06" stroke="#d4af37" stroke-width="2"/>
-<circle cx="600" cy="16" r="3.5" fill="#f6e27a"/>
-<circle cx="560" cy="14" r="3" fill="#d4af37"/><circle cx="640" cy="14" r="3" fill="#d4af37"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs><rect x="40" y="12" width="1120" height="4" rx="2" fill="url(#g)"/><circle cx="120" cy="14" r="7" fill="#38bdf8"><animate attributeName="cx" values="120;1080;120" dur="6s" repeatCount="indefinite"/></circle></svg>
